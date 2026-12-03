@@ -476,13 +476,22 @@ export function ExternalApplyView({
           </div>
 
           <div className="p-5 sm:p-6 space-y-5">
-            <div>
-              <h2 className="text-base font-display font-semibold text-[#0E1116] dark:text-white">
-                {t.formTitle}
-              </h2>
-              <p className="text-xs text-[#4B5361] dark:text-[#94A3B8] mt-1 leading-relaxed">
-                {t.formSubtitle}
-              </p>
+            <div className="flex items-start gap-3.5">
+              <span className="w-12 h-12 rounded-xl bg-white border border-[#E2E5EB] dark:border-white/15 p-1 flex items-center justify-center shrink-0 shadow-2xs overflow-hidden">
+                <img
+                  src="/assets/aistudio/Progetto_senza_titolo__2___1__abe23a49.png"
+                  alt="Economia Politica · Jobåån"
+                  className="w-full h-full object-contain"
+                />
+              </span>
+              <div>
+                <h2 className="text-base font-display font-semibold text-[#0E1116] dark:text-white">
+                  {t.formTitle}
+                </h2>
+                <p className="text-xs text-[#4B5361] dark:text-[#94A3B8] mt-1 leading-relaxed">
+                  {t.formSubtitle}
+                </p>
+              </div>
             </div>
 
             {/* Instant Confirmation Banner */}

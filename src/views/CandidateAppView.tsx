@@ -281,8 +281,12 @@ export function CandidateAppView({
                 {/* Phone Top Bar */}
                 <div className="px-5 pt-5 pb-3 flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2.5">
-                    <span className="w-8 h-8 rounded-lg bg-[#0B6E66] text-white font-display font-bold text-xs flex items-center justify-center shrink-0">
-                      RV
+                    <span className="w-10 h-10 rounded-xl bg-white border border-[#E2E5EB] dark:border-white/15 p-0.5 flex items-center justify-center shrink-0 shadow-2xs overflow-hidden">
+                      <img
+                        src="/assets/aistudio/Progetto_senza_titolo__2___1__abe23a49.png"
+                        alt="Economia Politica · Jobåån"
+                        className="w-full h-full object-contain"
+                      />
                     </span>
                     <span className="text-sm font-display font-semibold text-[#0E1116] dark:text-white">
                       {t.agency}
